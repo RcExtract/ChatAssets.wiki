@@ -24,5 +24,11 @@ This section teaches you how to create a shorten message within the configuratio
 * Message: the shorten message. Spaces are allowed.
 2. Save config and reload the plugin with _/chatassets reload_.
 There you go!
+## Remove a Shorten Message
+### Command
+This section teaches you how to remove a shorten message with commands in game. Make sure you have the permission _chatassets.messageshortener.remove_, or it won't work.
+1. Issue _/chatassets ms list_ to view what shorten messages saved, to confirm that the key you are about to unregister exists.
+3. Issue _/chatassets ms remove KEY_. If the plugin finds the key, it will remove the key along with the shorten message.
+There you go!
 ## Use a Shorten Message
 Using a shorten message is easy. For example, you have a key `shortkey`and a message `longmessage`. Then when you type `shortkey is shorten` and submit the message, the message sent is `longmessage is shorten`. **The output of the message can be modified by other functions in this plugin, like AntiCurse.**
