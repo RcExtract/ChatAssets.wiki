@@ -4,9 +4,9 @@ Message Shortener is believed a useful tool for players to chat quickly by typin
 ## Create A Shorten Message
 ### Command
 This section teaches you how to create a shorten message with commands in game. Make sure you have the permission _chatassets.messageshortener.add_, or it won't work.
-1. Issue _/chatassets messageshortener list_ to view what shorten messages saved, to confirm that the key you are about to register doesn't exists.
+1. Issue _/chatassets ms list_ to view what shorten messages saved, to confirm that the key you are about to register doesn't exists.
 2. Think of what message you want to be shorten and what key should it replace.
-3. Issue _/chatassets messageshortener add KEY_. If the plugin reserves a key for your registration successfully, it will tell you to simply type the message.
+3. Issue _/chatassets ms add KEY_. If the plugin reserves a key for your registration successfully, it will tell you to simply type the message.
 4. Type the message. It won't be received by other players and it will be saved as the shorten message.
 There you go!
 ### Configuration
